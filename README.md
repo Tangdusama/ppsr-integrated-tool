@@ -1,18 +1,17 @@
 # ppSR集成工具
 
-在一个窗口里完成角色配装、关卡与怪物配置、服务端和客户端启动。想比较不同的战斗操作时，可以用快速 SL 保存节点、回到节点，再尝试另一种选择。
+在一个窗口里完成角色配装、关卡与怪物配置、服务端和客户端启动。
 
-**Windows 10 / 11 · 64 位 · 当前版本 1.0.3 · 浅色 / 深色主题**
+**Windows 10 / 11 · 64 位 · 当前版本 1.0.4 · 浅色 / 深色主题**
 
-[下载安装包](https://github.com/Tangdusama/ppsr-integrated-tool/releases/latest) · [查看 1.0.3 更新内容](https://github.com/Tangdusama/ppsr-integrated-tool/releases/tag/v1.0.3) · [反馈问题](https://github.com/Tangdusama/ppsr-integrated-tool/issues)
+[下载安装包](https://github.com/Tangdusama/ppsr-integrated-tool/releases/latest) · [查看 1.0.4 更新内容](https://github.com/Tangdusama/ppsr-integrated-tool/releases/tag/v1.0.4) · [反馈问题](https://github.com/Tangdusama/ppsr-integrated-tool/issues)
 
-## 1.0.3 新增与调整
+## 1.0.4 新增与调整
 
-- **5.0 角色和装备**　流萤•末光、失乡客、终末开拓者和配套装备加入配置库。罗刹、灵砂、波提欧、乱破可切换强化版本。
-- **怪物和关卡**　新增 62 个怪物及变体，支持混沌回忆「太平新岁」和异相仲裁「逆行恶童」。
-- **角色形态和秘技**　支持在线应用形态，补全流萤•末光的敌方效果，校正 4.8.51 配套服务端原表的四个旧技能引用。升级后请重启服务端，同步当前编辑后重新挑战。
-- **启动与更新**　改进重新登录、下载链接识别和伤害统计插件版本选择。
-- **快速 SL 与排轴**　增加 4.7.53 回放适配、按种子重开木桩和逐击对照。**4.8.51 暂不支持快速 SL 回档。**
+- **服务器密码**　直接读取 password 频道。遇到 Discord HTTP 403 自动切换到 Edge 兼容模式，也可手动录入 Cipher 公告中的服务器密码。
+- **版本更新**　记住上次打开的分类，分别显示任务结果。发现补丁链冲突时仍可更新密码和软件。
+- **使用反馈**　可从版本公告直接前往 [GitHub Issues](https://github.com/Tangdusama/ppsr-integrated-tool/issues)。
+- **快速 SL**　本版保留原有界面，停止维护，后续版本将移除。4.8.51 客户端不支持快速 SL 回档。
 
 ## 角色配置：配装与技能集中调整
 
@@ -48,7 +47,7 @@
 
 *按波次排列敌人，怪物图片、编号与等级集中显示。截图为演示配置，实际可用内容以所用客户端和服务端为准。*
 
-## 快速 SL：从保存的回合再试一次
+## 快速 SL（已停止维护）
 
 回放功能依赖客户端版本。遇到卡停或回放差异时，请导出错误日志，附上队伍、关卡和操作步骤。
 
@@ -98,8 +97,8 @@ srtool 资料更新只更新可选角色、怪物、关卡和相关说明，不�
 
 | 安装包 | 大小 | 适合情况 |
 | --- | --- | --- |
-| [轻量版 Online](https://github.com/Tangdusama/ppsr-integrated-tool/releases/download/v1.0.3/ppSR-Integrated-Tool-1.0.3-Online-Setup-x64.exe) | 约 518 MB | 安装后首次启动联网下载约 1.49 GB 图片素材，支持暂停、续传与重试。 |
-| [完整安装包](https://github.com/Tangdusama/ppsr-integrated-tool/releases/download/v1.0.3/ppSR-Integrated-Tool-1.0.3-Setup-x64.exe) | 约 2.00 GB | 已包含图片素材，首次使用不需要另行下载素材。 |
+| [轻量版 Online](https://github.com/Tangdusama/ppsr-integrated-tool/releases/download/v1.0.4/ppSR-Integrated-Tool-1.0.4-Online-Setup-x64.exe) | 约 518 MB | 安装后首次启动联网下载约 1.49 GB 图片素材，支持暂停、续传与重试。 |
+| [完整安装包](https://github.com/Tangdusama/ppsr-integrated-tool/releases/download/v1.0.4/ppSR-Integrated-Tool-1.0.4-Setup-x64.exe) | 约 2.00 GB | 已包含图片素材，首次使用不需要另行下载素材。 |
 
 1. **安装工具**，轻量版先完成首次素材下载。不要安装到游戏目录内。
 
@@ -111,7 +110,7 @@ srtool 资料更新只更新可选角色、怪物、关卡和相关说明，不�
 
 安装包不包含游戏客户端和 ppSR 服务端，需要自行准备兼容版本。使用 Discord 更新来源时需自行登录；下载软件安装包和软件更新不需要 GitHub 账号。
 
-已有 **1.0.2 / 1.0.1 / 1.0.0 / 0.3.4** 的用户，可在 **“版本更新 → 软件更新”** 升级到 1.0.3，更新包同时补齐快速 SL 运行组件。保存编辑后按提示安装并正常退出，下次打开使用新版。配置档、草稿和设置会保留；已经安装且校验一致的图片素材继续使用，不重复下载全套图片。`update.zip` 由工具自动处理，不用于首次安装。
+已有 **1.0.3 / 1.0.2 / 1.0.1 / 1.0.0 / 0.3.4** 的用户，可在 **“版本更新 → 软件更新”** 升级到 1.0.4。保存编辑后按提示安装并正常退出，下次打开使用新版。配置档、草稿和设置会保留；已经安装且校验一致的图片素材继续使用，不重复下载全套图片。`update.zip` 由工具自动处理，不用于首次安装。
 
 软件更新会校验签名与文件哈希。轻量版下载较慢时，可直接选择完整安装包。向其他玩家分享时，请发送发布页的安装包，不要发送自己已经使用过的整个安装目录。
 
